@@ -85,13 +85,23 @@ figcaption { margin-top: 0.5rem; font-size: 0.95rem; color: #555; }
   border: 1px solid #b9c4bf;
   border-radius: 6px;
 }
-/* iPhone date boxes ignore the width above unless told they may shrink */
+/* iPhone date boxes ignore the width above unless the native styling is switched off */
 .enquiry-form input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
   display: block;
+  width: 100%;
   min-width: 0;
   max-width: 100%;
   box-sizing: border-box;
   min-height: 3rem;
+  background: #fff;
+  text-align: left;
+}
+.enquiry-form input[type="date"]::-webkit-date-and-time-value {
+  text-align: left;
+  min-height: 1.5em;
+  margin: 0;
 }
 .enquiry-form fieldset {
   border: 1px solid #dde3e0;
