@@ -171,7 +171,7 @@ figcaption { margin-top: 0.5rem; font-size: 0.95rem; color: #555; }
 }
 .button-outline { color: var(--accent); background: transparent; }
 .hero-photo { margin: 0; }
-.hero-photo img { width: 100%; border-radius: 8px; }
+.hero-photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 8px; }
 .photo-placeholder {
   display: grid;
   place-items: center;
@@ -255,3 +255,10 @@ main.section ul { padding-left: 1.25rem; }
   .header-phone { padding: 0.6rem 1rem; }
   .header-inner { column-gap: 1.5rem; }
 }
+
+/* Meet the team (About us) */
+.team { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-bottom: 1.5rem; }
+.team-member { margin: 0; }
+.team-member img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 8px; display: block; }
+.team-member figcaption { margin-top: 0.5rem; }
+.team-member figcaption strong { display: block; color: var(--accent); }
